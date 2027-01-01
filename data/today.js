@@ -1,1 +1,1 @@
-window.TODAY_CLOUD = {"date": "2026-12-31"};
+window.TODAY_CLOUD = {"date": "2027-01-01"};
